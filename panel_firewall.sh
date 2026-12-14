@@ -9,7 +9,7 @@
     echo "6. QUIERO REINICIAR EL FIREWALL"
     echo "7. QUIERO VOLVER AL MENU DE GESTORES"
 
-    read -p "¿CON QUE QUIERES EMPEZAR? (1-7): " opcion
+    read -p "¿con que quieres gestionar? (1-7): " opcion
 
     if [ "$opcion" -eq 1 ]; then
 
